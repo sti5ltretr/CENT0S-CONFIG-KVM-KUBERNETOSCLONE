@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="70mm" height="40mm" viewBox="0 0 70 40">
+  <title>CurrenTek Genesis EMG electrode pair template</title>
+  <desc>Two 10 mm by 24 mm electrodes with traces and pads. Dimensions are millimeters.</desc>
+  <rect x="0.2" y="0.2" width="69.6" height="39.6" fill="none" stroke="#000000" stroke-width="0.2"/>
+  <rect x="8" y="8" width="10" height="24" rx="2" fill="#000000"/>
+  <rect x="52" y="8" width="10" height="24" rx="2" fill="#000000"/>
+  <rect x="18" y="18.5" width="34" height="3" fill="#000000"/>
+  <rect x="4" y="2" width="6" height="4" fill="#000000"/>
+  <rect x="60" y="2" width="6" height="4" fill="#000000"/>
+  <rect x="6" y="6" width="2" height="4" fill="#000000"/>
+  <rect x="62" y="6" width="2" height="4" fill="#000000"/>
+</svg>
