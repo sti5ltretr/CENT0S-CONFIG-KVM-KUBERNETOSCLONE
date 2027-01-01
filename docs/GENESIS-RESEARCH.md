@@ -145,8 +145,17 @@ EQS-HBC, if the hardware is built, moves those features between devices on the s
 4. Feed only derived features into the twin. Keep raw waveforms local.
 5. Leave diagnosis, iron-density mapping, and packet capture out of the Genesis claims until each one has its own evidence.
 
-## 9. Sources used from the upload
+## 9. Genesis artwork
+
+The owner filed three images with CurrenTek Genesis. They are stored in `projects/currentek-genesis/artwork/`, and the catalog is `projects/currentek-genesis/artwork/CATALOG.md`.
+
+- `genesis-node-001-digital-twin.jpg` is the Genesis Node 001 visual. Its IEEE body-area, EQS-HBC, bioelectric, cardiac, and ZKP panels match the whitepaper direction. The same poster also labels hemoglobin-iron mapping, Wi-Fi packet metadata intercept, and a Minsky Moment countermeasure. Those three labels are artwork claims. The whitepaper removed the Minsky trait, limits ambient sensing to channel changes on the owner's own network, and does not define an iron-density measurement.
+- `the-one-nft-utility-token.jpg` is the Genesis ecosystem poster: one living NFT and utility token, with health, smart home, Wi-Fi, and multi-chain panels. The whitepaper still defines the NFT as a collectible access pass for a wellness system.
+- `eqs-hbc-graphene-cqd-figure.jpg` is the hardware research figure. It pairs a graphene and carbon-quantum-dot device stack with an EQS body channel and a touchscreen receiver. The touchscreen half matches the published ToSCom EQS-HBC model, in which the body is a lumped channel below about 20 MHz and the link is meant for touch. The uploaded copy is low resolution.
+
+## 10. Sources used from the upload
 
 - CurrenTek whitepaper v1.0, 2026, uploaded as `CurrenTek_Whitepaper_2_e278.pdf`.
 - Project images of EQS-HBC circuit models, intra-body and inter-body coupling, and the discrete PPG prototype board.
+- Genesis artwork filed by the owner: the Node 001 digital twin, The One poster, and the EQS-HBC graphene and carbon-dot figure.
 - The iPhone note was used only to see which claims had been mixed into CurrenTek. Those extra claims are listed in `docs/SEPARATION.md`.

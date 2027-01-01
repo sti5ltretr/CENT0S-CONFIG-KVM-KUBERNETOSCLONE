@@ -17,7 +17,7 @@ Genesis is a personal digital twin built from opt-in biosignals:
 
 The whitepaper already removed an earlier NFT trait named "Minsky Moment Liquidity Countermeasure."
 
-Research for this track is in `docs/GENESIS-RESEARCH.md`. Laser electrode templates are in `projects/currentek-genesis/laser/`.
+Research for this track is in `docs/GENESIS-RESEARCH.md`. Laser electrode templates are in `projects/currentek-genesis/laser/`. The Genesis Node 001 twin, The One token poster, and the EQS-HBC graphene figure are filed in `projects/currentek-genesis/artwork/`.
 
 ## 2. iPhone notes
 

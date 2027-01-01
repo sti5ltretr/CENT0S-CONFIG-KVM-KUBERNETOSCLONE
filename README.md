@@ -2,7 +2,7 @@
 
 This repository holds three separated tracks.
 
-- **CurrenTek Genesis** research and laser electrode templates: `docs/GENESIS-RESEARCH.md`, `projects/currentek-genesis/laser/`
+- **CurrenTek Genesis** research, artwork, and laser electrode templates: `docs/GENESIS-RESEARCH.md`, `projects/currentek-genesis/artwork/`, `projects/currentek-genesis/laser/`
 - **Ice swarm** local index of the separated projects: `projects/ice-swarm/`
 - **Seedstick** isolated owner-commanded seed: `docs/SEEDSTICK-GUIDE.md`
 
