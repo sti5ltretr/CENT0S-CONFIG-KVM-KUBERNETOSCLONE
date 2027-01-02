@@ -1,0 +1,7 @@
+cache/
+var/
+__pycache__/
+*.pyc
+.seedstick-state/
+seedstick/var/
+projects/ice-swarm/var/

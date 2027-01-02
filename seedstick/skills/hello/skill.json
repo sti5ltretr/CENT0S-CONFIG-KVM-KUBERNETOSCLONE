@@ -1,0 +1,7 @@
+{
+  "name": "hello",
+  "version": "1",
+  "summary": "Prints a local greeting. Uses no network.",
+  "entry": "run.py",
+  "network": false
+}

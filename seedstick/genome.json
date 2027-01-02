@@ -1,0 +1,22 @@
+{
+  "name": "seedstick",
+  "version": "0.1.0",
+  "purpose": "Minimal isolated seed. Enough to verify itself, grow a local runtime, take owner commands, learn inspected skills, and replicate only when the owner confirms.",
+  "network": "isolated",
+  "files": {
+    "bootstrap.sh": "8187029673f1b64968fd0ff80b8f7fefa662bd810acb45a7e005d0093743d478",
+    "host/SHA256SUMS": "f06ef86cd940070414aaa60be9a86c3c54d919f340b398952561f67f75b6c28a",
+    "host/fetch-prerequisites.sh": "8823ceb102a68db2243a31ef27f892eeffd4b32e33afe913654a0293638a713d",
+    "host/linux-start.sh": "7740ee8d507d623040d94bb63abb1156155b548d2df74d7503ccb560ef6d6d4d",
+    "host/macos-start.sh": "86194503be8eefc505f7c4c391bbb1936952f7ad88e48d7b83d2777dad0a1aba",
+    "host/windows-start.ps1": "179a60884075e06bb80285f157d11a1884d4006e5a2ceb45c889f75a2c0d4a5a",
+    "host/write-usb-linux.sh": "f180aae1dc96f726f3388c4be24a05c67664863f4c91a0de8120587f37e362dc",
+    "host/write-usb-macos.sh": "591d7a1871aa55bb7301305e5f46b3cef857d652a0681022e50f5013567fe5a1",
+    "host/write-usb-windows.ps1": "91648727b91a2ded1f3d795308006ed66c8ae3162ba742f3652d6e4fb014d2d7",
+    "pack.py": "ea62affe9716be71a1030f5cd75d8d25568395203f47b7eb6ffe9dd282a6c6b4",
+    "seedstick.py": "2056e7eb5a2ef80c9c5a515cc7d63b78aa411882e0bfc5930f065360f2043980",
+    "skills/hello/run.py": "434d7366d52fe5a71cbd5b63dc17566041f0d938bd41dfc536a5894f79da636c",
+    "skills/hello/skill.json": "4dcd8b52dbbcea03e3d79e940eaacdff9c735818c7fa2e2882d854c7ac918e81",
+    "skills/inbox/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
