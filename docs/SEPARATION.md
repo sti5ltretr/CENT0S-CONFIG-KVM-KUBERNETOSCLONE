@@ -46,6 +46,10 @@ Nothing from that Kimi project has been reconstructed or guessed. Drop the files
 
 `projects/ice-swarm/` is a local index of the separated tracks. It answers only from the node files stored there. It does not contain the missing Kimi material.
 
-## 5. Seedstick
+## 5. Agent OS
 
-Seedstick is the isolated owner-commanded seed for a thumb drive or a local folder. It is independent of CurrenTek, the coin notes, and the Kimi project. Guide: `docs/SEEDSTICK-GUIDE.md`.
+Agent OS is the secure self-improving operating system. It is a different project from CurrenTek.
+
+The first stage is only what it needs to get running: a minimal isolated seed, owner commands, and skills the owner inspects and adds. The seed in this repository is currently named Seedstick. It can stay as the starter name, with Agent OS as the name of the grown system.
+
+Agent OS takes instructions. It does not have thoughts or aims of its own. Guide: `docs/SEEDSTICK-GUIDE.md`.

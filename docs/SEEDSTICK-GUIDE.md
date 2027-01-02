@@ -1,5 +1,7 @@
 # Seedstick guide
 
+Seedstick is the minimal starter seed for Agent OS. Agent OS is a separate project from CurrenTek.
+
 Seedstick is a minimal seed. It carries only enough program to verify its own files, grow a local runtime, accept owner commands, learn a skill after the owner inspects it, and copy itself to an empty folder when the owner confirms.
 
 It stays isolated. The seed program never opens a network connection. It never writes a disk. USB writing is a separate host step.

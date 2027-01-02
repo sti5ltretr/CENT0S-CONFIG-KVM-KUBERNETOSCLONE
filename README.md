@@ -1,10 +1,10 @@
-# CurrenTek workspace and Seedstick
+# CurrenTek workspace and Agent OS
 
-This repository holds three separated tracks.
+CurrenTek and Agent OS are different projects. This repository holds the separated tracks.
 
 - **CurrenTek Genesis** research, artwork, and laser electrode templates: `docs/GENESIS-RESEARCH.md`, `projects/currentek-genesis/artwork/`, `projects/currentek-genesis/laser/`
 - **Ice swarm** local index of the separated projects: `projects/ice-swarm/`
-- **Seedstick** isolated owner-commanded seed: `docs/SEEDSTICK-GUIDE.md`
+- **Agent OS** starter seed, currently named Seedstick: `docs/SEEDSTICK-GUIDE.md`
 
 The Kimi Mac project is waiting for its files in `projects/kimi-mac/`. The iPhone notes stay outside the Genesis track. See `docs/SEPARATION.md`.
 
